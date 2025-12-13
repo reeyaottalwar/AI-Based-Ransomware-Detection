@@ -72,4 +72,4 @@ This project utilizes core libraries for high-performance machine learning:
 
 -----
 
-> **Built with Python** | *Finding the most efficient way to protect your digital world.*
+> **Authors** | *Reeya Ottalwar, Lithiga Jayaprakash, Geetika Saini, Kriti Upadhyay, Animesh Naroliya *
