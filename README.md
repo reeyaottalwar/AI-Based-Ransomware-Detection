@@ -72,4 +72,4 @@ This project utilizes core libraries for high-performance machine learning:
 
 -----
 
-> **Authors** | *Reeya Ottalwar, Lithiga Jayaprakash, Geetika Saini, Kriti Upadhyay, Animesh Naroliya *
+> **Authors** | *Reeya Ottalwar, Lithiga Jayaprakash, Geetika Saini, Kriti Upadhyay, Animesh Naroliya*
